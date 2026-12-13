@@ -90,6 +90,7 @@
   .consent-btn.accept { background: var(--green); color: #000; border-color: var(--green); }
   .consent-btn.decline { background: transparent; color: var(--muted); border-color: var(--border); }
 </style>
+  <script src="/consent.js" data-ga-id="G-5RNVMHRHLH" data-adsense="ca-pub-3075976219665558"></script>
 </head>
 <body>
 
@@ -163,14 +164,7 @@
     <button type="button" class="consent-btn decline" id="consentDecline">Decline</button>
   </div>
 </div>
-<script>
-(function(){var k='cronbuilder_analytics',id='G-5RNVMHRHLH';
-function load(){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config',id);var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);}
-function set(v){try{localStorage.setItem(k,v);}catch(e){}var b=document.getElementById('consentBanner');if(b)b.classList.add('hidden');if(v==='accepted')load();}
-var b=document.getElementById('consentBanner'),a=document.getElementById('consentAccept'),d=document.getElementById('consentDecline');
-if(!b)return;try{var c=localStorage.getItem(k);if(c==='accepted'){load();b.classList.add('hidden');return;}if(c==='declined'){b.classList.add('hidden');return;}}catch(e){}
-if(a)a.onclick=function(){set('accepted');};if(d)d.onclick=function(){set('declined');};})();
-</script>
+
 
 </body>
 </html>
