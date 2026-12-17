@@ -10,41 +10,75 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7456369134052118" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cron Expression Every Day at Midnight (0 0 * * *) | CronBuilder.dev</title>
-<meta name="description" content="The cron expression 0 0 * * * (or @daily) runs a job once per day at midnight (00:00) in the server's local timezone.">
+<title>Cron Every Day at Midnight (0 0 * * *)</title>
+<meta name="description" content="Run a cron job daily at midnight with 0 0 * * *. Check what each field means, preview the next runs and copy the schedule into your own crontab.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://cronbuilder.dev/cron/every-day/">
-<link rel="icon" href="/favicon.ico" sizes="any">
+
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cronbuilder.dev/cron/every-day/">
-<meta property="og:title" content="Cron Expression Every Day at Midnight (0 0 * * *)">
-<meta property="og:description" content="The cron expression 0 0 * * * (or @daily) runs a job once per day at midnight (00:00) in the server's local timezone.">
+<meta property="og:title" content="Cron Every Day at Midnight (0 0 * * *)">
+<meta property="og:description" content="Run a cron job daily at midnight with 0 0 * * *. Check what each field means, preview the next runs and copy the schedule into your own crontab.">
 <meta property="og:image" content="https://cronbuilder.dev/og-image.png">
 <meta property="og:site_name" content="CronBuilder.dev">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"What is @daily in cron?","acceptedAnswer":{"@type":"Answer","text":"@daily is an alias for 0 0 * * * — it runs once per day at midnight. Supported by most Unix cron implementations. Not all cloud schedulers support the shorthand."}},
-        {"@type":"Question","name":"Does 0 0 * * * run at midnight local time or UTC?","acceptedAnswer":{"@type":"Answer","text":"It runs at midnight in whatever timezone the cron daemon is configured with. On most cloud servers (AWS, GCP, Azure, Heroku) this is UTC. On a local Linux machine it follows your system timezone."}},
-        {"@type":"Question","name":"How do I run a daily cron job at a specific time like 9am?","acceptedAnswer":{"@type":"Answer","text":"Replace the hours field: 0 9 * * * runs at 9:00am every day. See the Daily at 9am page for more details."}}
+        {
+          "@type": "Question",
+          "name": "What is @daily in cron?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "@daily is an alias for 0 0 * * * — it runs once per day at midnight. Supported by most Unix cron implementations. Not all cloud schedulers support the shorthand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does 0 0 * * * run at midnight local time or UTC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It runs at midnight in whatever timezone the cron daemon is configured with. On most cloud servers (AWS, GCP, Azure, Heroku) this is UTC. On a local Linux machine it follows your system timezone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I run a daily cron job at a specific time like 9am?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Replace the hours field: 0 9 * * * runs at 9:00am every day. See the Daily at 9am page for more details."
+          }
+        }
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type":"ListItem","position":1,"name":"Home","item":"https://cronbuilder.dev/"},
-        {"@type":"ListItem","position":2,"name":"Cron Expressions","item":"https://cronbuilder.dev/cron/"},
-        {"@type":"ListItem","position":3,"name":"Cron Expression Every Day at Midnight","item":"https://cronbuilder.dev/cron/every-day/"}
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cronbuilder.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cron Expressions",
+          "item": "https://cronbuilder.dev/cron/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cron Every Day at Midnight (0 0 * * *)",
+          "item": "https://cronbuilder.dev/cron/every-day/"
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -122,6 +156,10 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   .consent-btn.accept { background: var(--green); color: #000; border-color: var(--green); }
   .consent-btn.decline { background: transparent; color: var(--muted); border-color: var(--border); }
 </style>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cron Every Day at Midnight (0 0 * * *)">
+  <meta name="twitter:description" content="Run a cron job daily at midnight with 0 0 * * *. Check what each field means, preview the next runs and copy the schedule into your own crontab.">
+  <meta name="twitter:image" content="https://cronbuilder.dev/og-image.png">
 </head>
 <body>
 

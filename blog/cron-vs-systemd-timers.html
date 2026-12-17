@@ -10,48 +10,36 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7456369134052118" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>systemd Timer vs Cron 2026 — Examples, Pros, Cons & Migration</title>
+<title>systemd Timer vs Cron – Examples, Pros, Cons &amp; Migration</title>
 <meta name="description" content="systemd timer vs cron guide for 2026: syntax examples, logging, missed-run recovery, dependencies, migration steps and when to use each scheduler.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://cronbuilder.dev/blog/cron-vs-systemd-timers.html">
-<link rel="icon" href="/favicon.ico" sizes="any">
+
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Cron vs systemd Timers: Which Should You Use in 2026?">
-<meta property="og:description" content="Cron: 1 line, zero setup. systemd timers: journald logging, missed-run recovery & dependency control. Side-by-side syntax and a clear decision guide.">
+<meta property="og:title" content="systemd Timer vs Cron – Examples, Pros, Cons &amp; Migration">
+<meta property="og:description" content="systemd timer vs cron guide for 2026: syntax examples, logging, missed-run recovery, dependencies, migration steps and when to use each scheduler.">
 <meta property="og:image" content="https://cronbuilder.dev/og-image.png">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://cronbuilder.dev/blog/cron-vs-systemd-timers.html">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Cron vs systemd Timers: Which Should You Use in 2026?",
-  "description": "Cron: 1 line, zero setup. systemd timers: journald logging, missed-run recovery & dependency control. Side-by-side syntax and a clear decision guide.",
-  "author": { "@type": "Organization", "name": "CronBuilder.dev" },
-  "publisher": { "@type": "Organization", "name": "CronBuilder.dev", "url": "https://cronbuilder.dev" },
+  "headline": "systemd Timer vs Cron – Examples, Pros, Cons & Migration",
+  "description": "systemd timer vs cron guide for 2026: syntax examples, logging, missed-run recovery, dependencies, migration steps and when to use each scheduler.",
+  "author": {
+    "@type": "Organization",
+    "name": "CronBuilder.dev"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CronBuilder.dev",
+    "url": "https://cronbuilder.dev"
+  },
   "datePublished": "2026-03-08",
   "dateModified": "2026-04-17",
   "mainEntityOfPage": "https://cronbuilder.dev/blog/cron-vs-systemd-timers.html"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Should I use cron or systemd timers?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Use cron for simple, single-command schedules where you want minimal setup. Use systemd timers when you need better logging (journald integration), dependency control (run after network is up), or the ability to catch up on missed runs. For most new Linux services, systemd timers are the better default." }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the systemd equivalent of a cron expression?",
-      "acceptedAnswer": { "@type": "Answer", "text": "systemd uses OnCalendar= in the [Timer] section. The format is different from cron: 'Mon..Fri *-*-* 09:00:00' is the equivalent of '0 9 * * 1-5'. systemd also supports OnBootSec= for boot-relative timing and OnUnitActiveSec= for intervals." }
-    }
-  ]
-}
-</script>
+}</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -158,6 +146,11 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   .consent-btn.decline { background: transparent; color: var(--muted); border-color: var(--border); }
   @media (max-width: 580px) { .side-by-side { grid-template-columns: 1fr; } }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cronbuilder.dev/"}, {"@type": "ListItem", "position": 2, "name": "systemd Timer vs Cron – Examples, Pros, Cons & Migration", "item": "https://cronbuilder.dev/blog/cron-vs-systemd-timers.html"}]}</script>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="systemd Timer vs Cron – Examples, Pros, Cons &amp; Migration">
+  <meta name="twitter:description" content="systemd timer vs cron guide for 2026: syntax examples, logging, missed-run recovery, dependencies, migration steps and when to use each scheduler.">
+  <meta name="twitter:image" content="https://cronbuilder.dev/og-image.png">
 </head>
 <body>
 

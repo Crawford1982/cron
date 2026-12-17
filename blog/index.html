@@ -10,14 +10,14 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7456369134052118" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog — Cron Tips & Guides | CronBuilder.dev</title>
-<meta name="description" content="Cron debugging, cron vs systemd, GitHub Actions scheduled workflows — practical guides for developers.">
+<title>Cron Guides – Testing, Troubleshooting and Scheduling</title>
+<meta name="description" content="Find a cron expression, debug a missed job or compare cron with systemd timers. Browse practical scheduling guides for Linux and GitHub Actions workflows.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://cronbuilder.dev/blog/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cronbuilder.dev/blog/">
-<meta property="og:title" content="Blog — Cron Tips & Guides">
-<meta property="og:description" content="Cron debugging, systemd timers, and GitHub Actions — practical guides for developers.">
+<meta property="og:title" content="Cron Guides – Testing, Troubleshooting and Scheduling">
+<meta property="og:description" content="Find a cron expression, debug a missed job or compare cron with systemd timers. Browse practical scheduling guides for Linux and GitHub Actions workflows.">
 <meta property="og:image" content="https://cronbuilder.dev/og-image.png">
 <meta property="og:site_name" content="CronBuilder.dev">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,6 +67,11 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   .consent-btn.accept { background: var(--green); color: #000; border-color: var(--green); }
   .consent-btn.decline { background: transparent; color: var(--muted); border-color: var(--border); }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cronbuilder.dev/"}, {"@type": "ListItem", "position": 2, "name": "Cron Guides – Testing, Troubleshooting and Scheduling", "item": "https://cronbuilder.dev/blog/"}]}</script>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cron Guides – Testing, Troubleshooting and Scheduling">
+  <meta name="twitter:description" content="Find a cron expression, debug a missed job or compare cron with systemd timers. Browse practical scheduling guides for Linux and GitHub Actions workflows.">
+  <meta name="twitter:image" content="https://cronbuilder.dev/og-image.png">
 </head>
 <body>
 
@@ -80,10 +85,12 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   <div class="breadcrumb">
     <a href="https://cronbuilder.dev">Home</a> › Blog
   </div>
-  <h1>Blog</h1>
+  <h1>Cron scheduling guides</h1>
   <p class="intro">Cron debugging, systemd timers, and GitHub Actions — practical guides that link straight to the builder when you need to validate an expression.</p>
 
-  <div class="article-list">
+  <h2>Which guide should you start with?</h2>
+<p>If the next run looks wrong, check the field order in the cheat sheet and test the expression against several dates. If the preview looks right but the command never runs, start with the troubleshooting guide and compare the scheduled environment with your interactive shell.</p>
+<div class="article-list">
     <a class="article-card" href="cron-job-not-running.html">
       <h2>Cron Job Not Running? 10 Causes + Exact Fixes (Debug in 10 Min)</h2>
       <p>No error, no log, no clue — the #1 cause is PATH (cron doesn't load .bashrc). Includes a 60-second diagnostic checklist and all 10 fixes with exact commands.</p>

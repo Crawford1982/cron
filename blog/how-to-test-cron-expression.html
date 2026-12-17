@@ -10,53 +10,36 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7456369134052118" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How to Test a Cron Expression Before Running It | CronBuilder.dev</title>
+<title>How to Test a Cron Before Running It</title>
 <meta name="description" content="5 ways to validate a cron expression before production — online testers, dry-run commands, croniter, Node.js unit tests, and monitoring pings.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://cronbuilder.dev/blog/how-to-test-cron-expression.html">
-<link rel="icon" href="/favicon.ico" sizes="any">
+
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="How to Test a Cron Expression Before Running It">
-<meta property="og:description" content="5 ways to validate a cron expression before production — online testers, dry-run commands, unit tests, and more.">
+<meta property="og:title" content="How to Test a Cron Before Running It">
+<meta property="og:description" content="5 ways to validate a cron expression before production — online testers, dry-run commands, croniter, Node.js unit tests, and monitoring pings.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://cronbuilder.dev/blog/how-to-test-cron-expression.html">
 <meta property="og:image" content="https://cronbuilder.dev/og-image.png">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "How to Test a Cron Expression Before Running It",
-  "description": "5 methods to test and validate a cron expression before deploying to production, including online tools, command-line checks, and unit testing approaches.",
-  "author": {"@type":"Organization","name":"CronBuilder.dev"},
-  "publisher": {"@type":"Organization","name":"CronBuilder.dev","url":"https://cronbuilder.dev"},
+  "headline": "How to Test a Cron Before Running It",
+  "description": "5 ways to validate a cron expression before production — online testers, dry-run commands, croniter, Node.js unit tests, and monitoring pings.",
+  "author": {
+    "@type": "Organization",
+    "name": "CronBuilder.dev"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CronBuilder.dev",
+    "url": "https://cronbuilder.dev"
+  },
   "datePublished": "2026-03-21",
   "dateModified": "2026-03-21",
   "mainEntityOfPage": "https://cronbuilder.dev/blog/how-to-test-cron-expression.html"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How do I test a cron expression without running the actual job?",
-      "acceptedAnswer": {"@type":"Answer","text":"The easiest way is to use an online cron expression tester like cronbuilder.dev — paste your expression to see a plain-English explanation and the next 10 scheduled run times instantly. For command-line testing, you can use date calculations or tools like croniter (Python) to list upcoming runs without modifying your crontab."}
-    },
-    {
-      "@type": "Question",
-      "name": "How do I validate a cron expression syntax?",
-      "acceptedAnswer": {"@type":"Answer","text":"Paste it into cronbuilder.dev — the tool validates the syntax immediately and highlights any errors. You can also run echo '*/5 * * * * true' | crontab - to check if cron accepts the expression, then crontab -l to verify and crontab -r to remove it."}
-    },
-    {
-      "@type": "Question",
-      "name": "What is the fastest way to see the next run times for a cron expression?",
-      "acceptedAnswer": {"@type":"Answer","text":"Use cronbuilder.dev — paste any expression to see the next 10 run times in your selected timezone instantly, with no signup required. For scripting, use Python's croniter library: from croniter import croniter; list(croniter('*/5 * * * *').get_next(datetime) for _ in range(10))."}
-    }
-  ]
-}
-</script>
+}</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -127,6 +110,11 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   .consent-btn.accept { background: var(--green); color: #000; border-color: var(--green); }
   .consent-btn.decline { background: transparent; color: var(--muted); border-color: var(--border); }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cronbuilder.dev/"}, {"@type": "ListItem", "position": 2, "name": "How to Test a Cron Before Running It", "item": "https://cronbuilder.dev/blog/how-to-test-cron-expression.html"}]}</script>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Test a Cron Before Running It">
+  <meta name="twitter:description" content="5 ways to validate a cron expression before production — online testers, dry-run commands, croniter, Node.js unit tests, and monitoring pings.">
+  <meta name="twitter:image" content="https://cronbuilder.dev/og-image.png">
 </head>
 <body>
 
@@ -168,7 +156,7 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   <!-- ═══════════════════════════════ -->
   <div class="step" id="online-tester">
     <div class="step-num">// method 1 — fastest</div>
-    <h3>Use an Online Cron Expression Tester</h3>
+    <h3 aria-level="2">Use an Online Cron Expression Tester</h3>
     <p>The quickest way to validate any expression is to paste it into an online tool that shows the next run times immediately. No install, no terminal, no risk.</p>
     <p><strong>CronBuilder.dev</strong> (this site) does exactly this — paste any 5-field or 6-field expression and see:</p>
     <ol>
@@ -187,7 +175,7 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   <!-- ═══════════════════════════════ -->
   <div class="step" id="dry-run">
     <div class="step-num">// method 2 — linux terminal</div>
-    <h3>Dry-run with a Throw-away Crontab</h3>
+    <h3 aria-level="2">Dry-run with a Throw-away Crontab</h3>
     <p>If you want to confirm the actual cron daemon accepts the syntax, install a temporary crontab, verify, then remove it. This is safe — it doesn't run the job, it just registers the schedule.</p>
     <pre><code># 1. Add a safe test cron — echo is harmless
 echo "*/5 * * * * echo 'test'" | crontab -
@@ -202,7 +190,7 @@ crontab -r</code></pre>
       <p><strong>Warning:</strong> <code>crontab -r</code> removes the <em>entire</em> crontab, not just the test line. If you have other jobs configured, save your current crontab first: <code>crontab -l &gt; ~/crontab.bak</code></p>
     </div>
 
-    <h3>Test with a high-frequency interval for rapid feedback</h3>
+    <h3 aria-level="2">Test with a high-frequency interval for rapid feedback</h3>
     <p>If you want to actually <em>watch</em> the job fire, temporarily set the interval to every minute and observe:</p>
     <pre><code># Replace your real schedule with * * * * * temporarily
 * * * * * /path/to/script.sh >> /tmp/cron-test.log 2>&1
@@ -218,7 +206,7 @@ tail -f /tmp/cron-test.log</code></pre>
   <!-- ═══════════════════════════════ -->
   <div class="step" id="croniter">
     <div class="step-num">// method 3 — python</div>
-    <h3>Use croniter (Python) to List Next Run Times</h3>
+    <h3 aria-level="2">Use croniter (Python) to List Next Run Times</h3>
     <p>If you're working in Python, <code>croniter</code> is the fastest way to compute next runs programmatically — useful for testing in scripts, CI pipelines, or notebooks.</p>
     <pre><code>pip install croniter</code></pre>
     <pre><code>from croniter import croniter
@@ -251,7 +239,7 @@ print(croniter.match("0 9 * * 1-5", datetime(2026, 3, 22, 9, 0)))  # False (Sund
   <!-- ═══════════════════════════════ -->
   <div class="step" id="unit-test">
     <div class="step-num">// method 4 — javascript / node</div>
-    <h3>Unit-test with cron-parser (Node.js)</h3>
+    <h3 aria-level="2">Unit-test with cron-parser (Node.js)</h3>
     <p>In Node.js projects, <code>cron-parser</code> lets you iterate over next runs in tests. This is the approach to use when your cron expression lives in config and you want it covered by CI.</p>
     <pre><code>npm install cron-parser</code></pre>
     <pre><code>const parser = require('cron-parser');
@@ -291,7 +279,7 @@ describe('report schedule', () => {
   <!-- ═══════════════════════════════ -->
   <div class="step" id="monitoring">
     <div class="step-num">// method 5 — production verification</div>
-    <h3>Use a Monitoring Ping to Confirm It Actually Ran</h3>
+    <h3 aria-level="2">Use a Monitoring Ping to Confirm It Actually Ran</h3>
     <p>Once the job is deployed, the safest ongoing test is to have it ping a monitoring URL each time it runs. If the ping doesn't arrive within the expected window, you get an alert. This is called a <strong>heartbeat check</strong> or dead man's switch.</p>
     <pre><code># In your crontab, add a curl ping after your job succeeds
 */5 * * * * /path/to/script.sh && curl -fsS https://hc-ping.com/YOUR-UUID</code></pre>

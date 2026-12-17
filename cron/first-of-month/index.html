@@ -10,41 +10,75 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7456369134052118" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cron Expression First Day of Every Month (0 0 1 * *) | CronBuilder.dev</title>
-<meta name="description" content="The cron expression 0 0 1 * * runs a job on the 1st of every month at midnight. Ideal for monthly reports, billing, and backups.">
+<title>Cron First Day of Every Month (0 0 1 * *)</title>
+<meta name="description" content="Run a cron job on the first of each month with 0 0 1 * *. Check what each field means, preview the next runs and copy the schedule into your own crontab.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://cronbuilder.dev/cron/first-of-month/">
-<link rel="icon" href="/favicon.ico" sizes="any">
+
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cronbuilder.dev/cron/first-of-month/">
-<meta property="og:title" content="Cron Expression First Day of Every Month (0 0 1 * *)">
-<meta property="og:description" content="The cron expression 0 0 1 * * runs a job on the 1st of every month at midnight. Ideal for monthly reports, billing, and backups.">
+<meta property="og:title" content="Cron First Day of Every Month (0 0 1 * *)">
+<meta property="og:description" content="Run a cron job on the first of each month with 0 0 1 * *. Check what each field means, preview the next runs and copy the schedule into your own crontab.">
 <meta property="og:image" content="https://cronbuilder.dev/og-image.png">
 <meta property="og:site_name" content="CronBuilder.dev">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"What is @monthly in cron?","acceptedAnswer":{"@type":"Answer","text":"@monthly is an alias for 0 0 1 * * — it runs at midnight on the 1st of every month."}},
-        {"@type":"Question","name":"How do I run a cron job on the last day of every month?","acceptedAnswer":{"@type":"Answer","text":"The last day varies (28–31). A common trick: 0 0 28-31 * * [ $(date +%d) -eq $(cal | awk 'NF{last=$NF} END{print last}') ] && /path/to/script.sh. Alternatively, use a scheduler that supports L (like Quartz: 0 0 0 L * ?)."}},
-        {"@type":"Question","name":"How do I run a job on the 15th and last day of each month?","acceptedAnswer":{"@type":"Answer","text":"For the 15th: 0 0 15 * *. Combine with the last-day trick above, or use two separate cron lines."}}
+        {
+          "@type": "Question",
+          "name": "What is @monthly in cron?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "@monthly is an alias for 0 0 1 * * — it runs at midnight on the 1st of every month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I run a cron job on the last day of every month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The last day varies (28–31). A common trick: 0 0 28-31 * * [ $(date +%d) -eq $(cal | awk 'NF{last=$NF} END{print last}') ] && /path/to/script.sh. Alternatively, use a scheduler that supports L (like Quartz: 0 0 0 L * ?)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I run a job on the 15th and last day of each month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For the 15th: 0 0 15 * *. Combine with the last-day trick above, or use two separate cron lines."
+          }
+        }
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type":"ListItem","position":1,"name":"Home","item":"https://cronbuilder.dev/"},
-        {"@type":"ListItem","position":2,"name":"Cron Expressions","item":"https://cronbuilder.dev/cron/"},
-        {"@type":"ListItem","position":3,"name":"Cron Expression First Day of Every Month","item":"https://cronbuilder.dev/cron/first-of-month/"}
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cronbuilder.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cron Expressions",
+          "item": "https://cronbuilder.dev/cron/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cron First Day of Every Month (0 0 1 * *)",
+          "item": "https://cronbuilder.dev/cron/first-of-month/"
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -122,6 +156,10 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   .consent-btn.accept { background: var(--green); color: #000; border-color: var(--green); }
   .consent-btn.decline { background: transparent; color: var(--muted); border-color: var(--border); }
 </style>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cron First Day of Every Month (0 0 1 * *)">
+  <meta name="twitter:description" content="Run a cron job on the first of each month with 0 0 1 * *. Check what each field means, preview the next runs and copy the schedule into your own crontab.">
+  <meta name="twitter:image" content="https://cronbuilder.dev/og-image.png">
 </head>
 <body>
 

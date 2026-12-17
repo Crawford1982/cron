@@ -15,12 +15,12 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 <!-- ═══════════════════════════════════════════════
      PRIMARY SEO
 ═══════════════════════════════════════════════ -->
-<title>Cron Expression Syntax Reference | Crontab Generator</title>
-<meta name="description" content="Free cron expression generator and explainer. Build cron jobs visually, validate syntax, convert natural language, and preview next run times in any timezone.">
+<title>Cron Expression Generator and Schedule Preview</title>
+<meta name="description" content="Build a cron expression, read its meaning in plain English and preview upcoming runs in your time zone. Check the schedule before copying it into crontab.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="CronBuilder.dev">
 <link rel="canonical" href="https://cronbuilder.dev/">
-<link rel="icon" href="/favicon.ico" sizes="any">
+
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
 <!-- ═══════════════════════════════════════════════
@@ -28,8 +28,8 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 ═══════════════════════════════════════════════ -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cronbuilder.dev/">
-<meta property="og:title" content="Cron Expression Builder & Explainer — Free">
-<meta property="og:description" content="Instantly build or decode any cron expression. Plain-English explanations, visual builder, next 10 run times. Free, no login.">
+<meta property="og:title" content="Cron Expression Generator and Schedule Preview">
+<meta property="og:description" content="Build a cron expression, read its meaning in plain English and preview upcoming runs in your time zone. Check the schedule before copying it into crontab.">
 <meta property="og:image" content="https://cronbuilder.dev/og-image.png">
 <meta property="og:site_name" content="CronBuilder.dev">
 
@@ -38,8 +38,8 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 ═══════════════════════════════════════════════ -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@cronbuilder">
-<meta name="twitter:title" content="Cron Expression Builder & Explainer — Free">
-<meta name="twitter:description" content="Instantly build or decode any cron expression. Visual builder + plain-English output + next run times.">
+<meta name="twitter:title" content="Cron Expression Generator and Schedule Preview">
+<meta name="twitter:description" content="Build a cron expression, read its meaning in plain English and preview upcoming runs in your time zone. Check the schedule before copying it into crontab.">
 <meta name="twitter:image" content="https://cronbuilder.dev/og-image.png">
 
 <!-- ═══════════════════════════════════════════════
@@ -47,8 +47,7 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
      FAQ schema = Google rich results (answers shown directly in search)
      SoftwareApplication schema = app listing in search
 ═══════════════════════════════════════════════ -->
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -57,54 +56,19 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
       "url": "https://cronbuilder.dev",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Web",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
       "description": "Free online tool to build, explain, and validate cron expressions. Visual builder, plain-English output, and next scheduled run times.",
-      "author": { "@type": "Organization", "name": "CronBuilder.dev" }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is a cron expression?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A cron expression is a string of 5 fields (minute, hour, day-of-month, month, day-of-week) that defines a recurring schedule for automated tasks. It is used by the Unix cron daemon and virtually every scheduler in modern DevOps." }
-        },
-        {
-          "@type": "Question",
-          "name": "What does */5 mean in a cron expression?",
-          "acceptedAnswer": { "@type": "Answer", "text": "*/5 means every 5 units. In the minute field, */5 means every 5 minutes. The / operator defines a step interval over the full range of that field." }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I run a cron job every weekday?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Use 0 9 * * 1-5 to run at 9am every Monday through Friday. The 1-5 in the weekday field is a range from Monday (1) to Friday (5). Sunday is 0, Saturday is 6." }
-        },
-        {
-          "@type": "Question",
-          "name": "Can a cron job run every second?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Standard Unix cron only supports per-minute granularity. For sub-minute scheduling, use systemd timers, or a purpose-built job runner like BullMQ, Sidekiq, or Celery." }
-        },
-        {
-          "@type": "Question",
-          "name": "What does @reboot mean in cron?",
-          "acceptedAnswer": { "@type": "Answer", "text": "@reboot is a special shorthand that runs a command once when the system starts. It does not have a regular recurring schedule." }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between cron month numbers and names?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most cron implementations accept both numbers (1-12) and three-letter abbreviations (JAN-DEC). January is 1, December is 12." }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://cronbuilder.dev/" }
-      ]
+      "author": {
+        "@type": "Organization",
+        "name": "CronBuilder.dev"
+      }
     }
   ]
-}
-</script>
+}</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
@@ -684,7 +648,7 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   <div class="affiliate">
     <div class="affiliate-icon">☁️</div>
     <div>
-      <h3>Need to run cron jobs without a server?</h3>
+      <h3 aria-level="2">Need to run cron jobs without a server?</h3>
       <p>Managed cron services handle reliability, logging, retries, and failure alerts so you don't have to babysit a VPS.</p>
       <div class="affiliate-links">
         <a class="aff-link" href="https://render.com/docs/cronjobs" target="_blank" rel="noopener noreferrer sponsored">Render Cron Jobs →</a>
@@ -702,7 +666,7 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   <div class="affiliate">
     <div class="affiliate-icon">🔔</div>
     <div>
-      <h3>Know when your cron jobs fail silently</h3>
+      <h3 aria-level="2">Know when your cron jobs fail silently</h3>
       <p>Silent cron failures are invisible — no error, no alert. Cron monitoring tools ping a URL each time your job runs and alert you if it stops or is late.</p>
       <div class="affiliate-links">
         <a class="aff-link" href="https://healthchecks.io" target="_blank" rel="noopener noreferrer sponsored">Healthchecks.io (free tier) →</a>

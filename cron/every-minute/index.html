@@ -11,40 +11,74 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7456369134052118" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cron Every Minute: * * * * * Explained and Tested</title>
-<meta name="description" content="The cron expression * * * * * runs a job every minute. It is the most frequent standard cron schedule possible.">
+<meta name="description" content="Run a cron job every minute with * * * * *. Check what each field means, preview the next scheduled runs and copy the schedule into your own crontab.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://cronbuilder.dev/cron/every-minute/">
-<link rel="icon" href="/favicon.ico" sizes="any">
+
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cronbuilder.dev/cron/every-minute/">
-<meta property="og:title" content="Cron Expression Every Minute (* * * * *)">
-<meta property="og:description" content="The cron expression * * * * * runs a job every minute. It is the most frequent standard cron schedule possible.">
+<meta property="og:title" content="Cron Every Minute: * * * * * Explained and Tested">
+<meta property="og:description" content="Run a cron job every minute with * * * * *. Check what each field means, preview the next scheduled runs and copy the schedule into your own crontab.">
 <meta property="og:image" content="https://cronbuilder.dev/og-image.png">
 <meta property="og:site_name" content="CronBuilder.dev">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"Can cron run more frequently than every minute?","acceptedAnswer":{"@type":"Answer","text":"No — standard Unix cron only supports per-minute granularity. For sub-minute tasks use systemd timers (OnCalendar=*:*:0/30 for every 30 seconds), or a purpose-built job queue like BullMQ, Celery, or Sidekiq."}},
-        {"@type":"Question","name":"Is * * * * * the same as @minutely?","acceptedAnswer":{"@type":"Answer","text":"Most cron implementations do not support @minutely. Use * * * * * explicitly."}},
-        {"@type":"Question","name":"Will * * * * * cause issues if my job takes longer than a minute?","acceptedAnswer":{"@type":"Answer","text":"Yes — if the previous run has not finished before the next trigger fires, you may get overlapping jobs. Use file locking (flock) or check for a running process to prevent overlap."}}
+        {
+          "@type": "Question",
+          "name": "Can cron run more frequently than every minute?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — standard Unix cron only supports per-minute granularity. For sub-minute tasks use systemd timers (OnCalendar=*:*:0/30 for every 30 seconds), or a purpose-built job queue like BullMQ, Celery, or Sidekiq."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is * * * * * the same as @minutely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most cron implementations do not support @minutely. Use * * * * * explicitly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will * * * * * cause issues if my job takes longer than a minute?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — if the previous run has not finished before the next trigger fires, you may get overlapping jobs. Use file locking (flock) or check for a running process to prevent overlap."
+          }
+        }
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type":"ListItem","position":1,"name":"Home","item":"https://cronbuilder.dev/"},
-        {"@type":"ListItem","position":2,"name":"Cron Expressions","item":"https://cronbuilder.dev/cron/"},
-        {"@type":"ListItem","position":3,"name":"Cron Expression Every Minute","item":"https://cronbuilder.dev/cron/every-minute/"}
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cronbuilder.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cron Expressions",
+          "item": "https://cronbuilder.dev/cron/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cron Every Minute: * * * * * Explained and Tested",
+          "item": "https://cronbuilder.dev/cron/every-minute/"
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -122,6 +156,10 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   .consent-btn.accept { background: var(--green); color: #000; border-color: var(--green); }
   .consent-btn.decline { background: transparent; color: var(--muted); border-color: var(--border); }
 </style>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cron Every Minute: * * * * * Explained and Tested">
+  <meta name="twitter:description" content="Run a cron job every minute with * * * * *. Check what each field means, preview the next scheduled runs and copy the schedule into your own crontab.">
+  <meta name="twitter:image" content="https://cronbuilder.dev/og-image.png">
 </head>
 <body>
 
