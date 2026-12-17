@@ -52,6 +52,25 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 
 # First day of the month at 08:00 UTC
 0 8 1 * *</pre>
+<h2>Run a weekday smoke test before the team signs in</h2>
+<p>Suppose a hosted service has a public health endpoint and your team wants a check on weekday mornings. Use the builder to preview <code>17 7 * * 1-5</code>. With the default UTC schedule this requests a run at 07:17 GMT in winter and 08:17 BST in summer. Leave time for a delayed start.</p>
+<p>Save the following as <code>.github/workflows/morning-check.yml</code>. Set the repository variable <code>HEALTH_URL</code> to your own public status endpoint. Use a read-only endpoint designed for a simple GET request.</p>
+<pre class="code">name: Weekday availability check
+on:
+  schedule:
+    - cron: '17 7 * * 1-5'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check service response
+        env:
+          HEALTH_URL: ${{ vars.HEALTH_URL }}
+        run: curl --fail --silent --show-error --max-time 30 "$HEALTH_URL"</pre>
+<p>Put the workflow on the default branch and run it manually first. A missing variable or a failed HTTP request should give you a failed step. Confirm the expected response in the log. Keep the response free of private data.</p>
+<p>A successful request can still return a maintenance page or a redirect. If that matters, add a check for the expected status and body. Compare a later scheduled run with the manual test before relying on it. See <a href="https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax">GitHub’s workflow syntax</a> for schedule and branch rules.</p>
 <h2>How to test it</h2>
 <p>Use the main builder to preview upcoming runs, commit the workflow with workflow_dispatch enabled, then run it once manually. Check that secrets, permissions, branch filters, and working directories behave the same way in the scheduled run as they do in a pull request or manual run. If the schedule controls a business process, add a short log line at the start and end of the workflow so failures are easier to diagnose later.</p>
 <h2>FAQ</h2>
