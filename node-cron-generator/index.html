@@ -32,7 +32,12 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 </head>
 <body>
 <header><a class="logo" href="/">CronBuilder.dev</a></header>
-<section class="hero"><main><div class="eyebrow">Cron generator</div><h1>Node cron generator</h1><p class="lead">Build node-cron expressions for JavaScript jobs. Preview the schedule, copy the expression, and understand which jobs need timezone handling.</p><div class="expr"><span id="expr">*/15 * * * *</span><button class="copy" onclick="navigator.clipboard.writeText('*/15 * * * *');gtag('event','copy_cron_expression',{page:'node-cron-generator'})">Copy</button></div></main></section>
+<section class="hero"><main><div class="eyebrow">Cron generator</div><h1>Node cron generator</h1><p class="lead">Build node-cron expressions for JavaScript jobs. Preview the schedule, copy the expression, and understand which jobs need timezone handling.</p><div class="expr"><span id="expr">*/15 * * * *</span><button class="copy" onclick="navigator.clipboard.writeText('*/15 * * * *');gtag('event','copy_cron_expression',{page:'node-cron-generator'})">Copy</button></div><!-- AdSense display unit -->
+<div class="container" style="text-align:center;margin:1.5rem auto;max-width:728px">
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7456369134052118" data-ad-slot="5600859070" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+</main></section>
 <main>
 <section class="grid"><div class="card"><strong>node-cron uses familiar cron syntax.</strong><br>Most jobs use the five-field format: minute, hour, day of month, month, day of week.</div><div class="card"><strong>Timezone needs a decision.</strong><br>Set it explicitly for customer reminders, reports, billing, and other time-sensitive jobs.</div><div class="card"><strong>Your process must be alive.</strong><br>A cron expression cannot run if the Node process, container, or worker is stopped.</div></section>
 <h2>When this schedule fits</h2>
