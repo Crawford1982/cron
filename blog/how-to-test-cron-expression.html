@@ -285,7 +285,7 @@ describe('report schedule', () => {
 */5 * * * * /path/to/script.sh && curl -fsS https://hc-ping.com/YOUR-UUID</code></pre>
     <p>The <code>&&</code> means the ping only fires if your script exits with code 0 (success). If the script fails or the cron doesn't run, the monitoring service alerts you.</p>
     <div class="callout-blue">
-      <p><strong>Free options:</strong> <a href="https://healthchecks.io" target="_blank" rel="noopener noreferrer">Healthchecks.io</a> offers a generous free tier (20 checks). <a href="https://betterstack.com/better-cron" target="_blank" rel="noopener noreferrer">BetterStack</a> and <a href="https://cronitor.io" target="_blank" rel="noopener noreferrer">Cronitor</a> both offer free tiers with alerts via email and Slack.</p>
+      <p><strong>Free options:</strong> <a href="https://healthchecks.io" target="_blank" rel="noopener noreferrer">Healthchecks.io</a> offers a generous free tier (20 checks). <a href="https://betterstack.com/docs/uptime/cron-and-heartbeat-monitor/" target="_blank" rel="noopener noreferrer">BetterStack</a> and <a href="https://cronitor.io" target="_blank" rel="noopener noreferrer">Cronitor</a> both offer free tiers with alerts via email and Slack.</p>
     </div>
     <p>This is the only method that catches <em>runtime</em> failures (script errors, environment issues, server downtime) rather than just syntax problems. For any production job you care about, add a monitoring ping.</p>
   </div>
