@@ -60,7 +60,7 @@ MAILTO=ops@example.com
 <h2>Schedule a nightly Python report with its virtual environment</h2>
 <p>Assume a project in <code>/srv/reports</code> with a virtual environment called <code>.venv</code>. The script reads a template relative to the project directory. This entry belongs in the user crontab edited with <code>crontab -e</code>. Replace the paths with your own.</p>
 <pre class="code">17 2 * * * (cd /srv/reports &amp;&amp; /srv/reports/.venv/bin/python daily.py) &gt;&gt; /srv/reports/daily.log 2&gt;&amp;1</pre>
-<p>The job starts at 02:17 on the schedulerâ€™s clock. Calling the environmentâ€™s interpreter directly makes its installed packages available without activating an interactive shell. The directory change matters separately. Without it the interpreter may work while the script fails to find its template.</p>
+<p>The job starts at 02:17 on the scheduler’s clock. Calling the environment’s interpreter directly makes its installed packages available without activating an interactive shell. The directory change matters separately. Without it the interpreter may work while the script fails to find its template.</p>
 <h2>Check a missing report in execution order</h2>
 <p>Run the parenthesised command as the scheduled user. Confirm that the user can write the log as well as the output. The shell opens the log before starting Python, so a permissions failure there can leave you with no script output at all.</p>
 <p>Test with a disposable output file. Check that the report covers the intended business date, particularly if the host uses UTC and the report uses UK dates. Put date formatting inside Python to avoid special handling of percent signs in crontab.</p>
